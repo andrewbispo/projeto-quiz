@@ -1,0 +1,320 @@
+:root {
+    --primary: #6366f1;
+    --bg: #fdf2f8;
+    --text: #1e293b;
+    --card-bg: #ffffff;
+    --border: 3px solid #1e293b;
+    --shadow: 6px 6px 0px #1e293b;
+}
+
+[data-theme='dark'] {
+    --bg: #1e293b;
+    --text: #f8fafc;
+    --card-bg: #334155;
+    --border: 3px solid #f8fafc;
+    --shadow: 6px 6px 0px #f8fafc;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Fredoka', sans-serif;
+}
+
+/* Definição do Modo Escuro */
+body.dark-mode {
+    --bg: #0f172a;
+    --text: #f8fafc;
+    --card-bg: #1e293b;
+    --muted: #94a3b8;
+}
+
+body {
+    transition: background-color 0.3s ease, color 0.3s ease;
+    background-color: var(--bg);
+    color: var(--text);
+    transition: 0.3s;
+}
+
+/* --- Ajustes de Contraste para o Modo Escuro --- */
+
+body.dark-mode .hero-search input {
+    background-color: #1e293b;
+    /* Cor um pouco mais clara que o fundo */
+    color: #f8fafc;
+    /* Texto branco/claro */
+    border: 2px solid #ffffff !important;
+}
+
+/* Garante que o placeholder também fique visível */
+body.dark-mode .hero-search input::placeholder {
+    color: #ffffff;
+}
+
+/* Ajuste do botão Ver Mais no Dark Mode */
+body.dark-mode .load-more-btn {
+    background-color: #1e293b;
+    color: #f8fafc;
+    border: 2px solid #6366f1;
+    /* Borda com sua cor primária */
+}
+
+/* Hover do botão no Dark Mode */
+body.dark-mode .load-more-btn:hover {
+    background-color: #6366f1;
+    color: white;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.2rem 5%;
+    background: var(--card-bg);
+    border-bottom: var(--border);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.logo {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--primary);
+    cursor: pointer;
+}
+
+.nav-links {
+    display: flex;
+    gap: 2rem;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: var(--text);
+    font-weight: 600;
+    transition: color 0.2s;
+}
+
+.nav-links a:hover {
+    color: var(--primary);
+}
+
+.nav-actions {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+/* Botão de Tema como uma 'bolha' */
+.icon-btn {
+    background: var(--bg);
+    border: var(--border);
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    cursor: pointer;
+    font-size: 1.2rem;
+    transition: transform 0.2s;
+}
+
+.icon-btn:hover {
+    transform: scale(1.1);
+}
+
+/* Login Button */
+.btn-login {
+    background: var(--primary);
+    color: white;
+    padding: 0.6rem 1.2rem;
+    border-radius: 12px;
+    text-decoration: none;
+    font-weight: 600;
+    border: var(--border);
+}
+
+.hero {
+    background: var(--card-bg);
+    border-bottom: var(--border);
+    padding: 3rem 1.5rem;
+    text-align: center;
+    border-radius: 0 0 40px 40px;
+    /* Curva na parte de baixo */
+    box-shadow: 0 10px 0 rgba(0, 0, 0, 0.05);
+    margin-bottom: 2rem;
+}
+
+.hero h1 {
+    font-size: 3rem;
+    color: var(--primary);
+    margin-bottom: 0.5rem;
+    letter-spacing: -1px;
+}
+
+.hero p {
+    color: var(--muted);
+    font-size: 1.2rem;
+    margin-bottom: 2rem;
+}
+
+.hero-search {
+    max-width: 600px;
+    margin: 0 auto 1.5rem auto;
+}
+
+/* Tags de tendências */
+.trending-tags {
+    display: flex;
+    justify-content: center;
+    gap: 0.8rem;
+    flex-wrap: wrap;
+    font-size: 0.9rem;
+}
+
+.tag {
+    background: var(--bg);
+    padding: 0.4rem 1rem;
+    border: var(--border);
+    border-radius: 20px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.tag:hover {
+    background: var(--primary);
+    color: white;
+}
+
+.search-section {
+    display: flex;
+    justify-content: center;
+    margin: 2rem 0;
+}
+
+#searchInput {
+    width: 100%;
+    max-width: 500px;
+    padding: 1rem 1.5rem;
+    border: var(--border);
+    /* Usa a borda grossa do seu tema */
+    border-radius: 50px;
+    /* Bem arredondado */
+    font-size: 1rem;
+    background: var(--card-bg);
+    color: var(--text);
+    outline: none;
+    box-shadow: var(--shadow);
+    transition: transform 0.2s;
+}
+
+#searchInput:focus {
+    transform: scale(1.02);
+    border-color: var(--primary);
+}
+
+/* Cards Cartoonescos */
+.quiz-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 2rem;
+    padding: 2rem;
+}
+
+.quiz-card {
+    background: var(--card-bg);
+    border: var(--border);
+    border-radius: 20px;
+    padding: 1.5rem;
+    box-shadow: var(--shadow);
+    transition: transform 0.2s;
+}
+
+.quiz-card:hover {
+    transform: translate(-4px, -4px);
+}
+
+.play-btn {
+    width: 100%;
+    padding: 0.8rem;
+    background: var(--primary);
+    color: white;
+    border: var(--border);
+    border-radius: 12px;
+    font-weight: 600;
+    cursor: pointer;
+    margin-top: 1rem;
+}
+
+.container-btn {
+    display: flex;
+    justify-content: center;
+    margin-top: 2rem;
+}
+
+.load-more-btn {
+    padding: 1rem 2rem;
+    background: var(--card-bg);
+    border: var(--border);
+    border-radius: 50px;
+    font-weight: 700;
+    font-size: 1rem;
+    cursor: pointer;
+    box-shadow: var(--shadow);
+    transition: transform 0.2s, background 0.2s;
+}
+
+.load-more-btn:hover {
+    transform: scale(1.05);
+    background: var(--primary);
+    color: white;
+}
+
+/* Estilo do Ranking */
+.ranking-section {
+    padding: 2rem 5%;
+    max-width: 800px;
+    margin: 2rem auto;
+}
+
+.ranking-section h2 {
+    text-align: center;
+    margin-bottom: 1.5rem;
+    color: var(--text);
+}
+
+.ranking-card {
+    background: var(--card-bg);
+    border: var(--border);
+    border-radius: 20px;
+    padding: 1.5rem;
+    box-shadow: var(--shadow);
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th,
+td {
+    padding: 1rem;
+    text-align: left;
+    border-bottom: 1px solid var(--border);
+}
+
+tr:last-child td {
+    border-bottom: none;
+}
+
+/* Estilo do Footer */
+footer {
+    text-align: center;
+    padding: 3rem;
+    margin-top: 4rem;
+    border-top: var(--border);
+    background: var(--card-bg);
+    color: var(--text);
+    font-weight: 600;
+}

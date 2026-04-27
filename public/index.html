@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QuizMania | O seu desafio diário</title>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <header class="navbar">
+        <div class="logo">🧠 QuizMania</div>
+
+        <nav class="nav-links">
+            <a href="#inicio">Início</a>
+            <a href="#ranking">Ranking</a>
+        </nav>
+
+        <div class="nav-actions">
+            <button id="themeToggle" class="icon-btn" aria-label="Alternar tema">🌙</button>
+            <a href="#" class="btn-login">Entrar</a>
+            <button id="menuToggle" class="hamburger" aria-label="Menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+        </div>
+    </header>
+
+    <main id="inicio" class="quiz-container">
+        <section class="hero">
+            <div class="hero-content">
+                <h1>QuizMania 🧠</h1>
+                <p>Domine o conhecimento, suba no ranking e seja a mente mais afiada da rede!</p>
+
+                <div class="hero-search">
+                    <input type="text" id="searchInput" placeholder="O que você quer aprender hoje?">
+                </div>
+            </div>
+        </section>
+        <div id="quizGrid" class="quiz-grid"></div>
+
+        <div class="container-btn">
+            <button id="loadMoreBtn" class="load-more-btn">Ver mais quizzes 🧠</button>
+        </div>
+
+        <section id="ranking" class="ranking-section">
+            <h2>🏆 Top Jogadores</h2>
+            <div class="ranking-card">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Pos</th>
+                            <th>Jogador</th>
+                            <th>Pontos</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>🥇 1º</td>
+                            <td>Ana Silva</td>
+                            <td>1250</td>
+                        </tr>
+                        <tr>
+                            <td>🥈 2º</td>
+                            <td>Carlos Souza</td>
+                            <td>1100</td>
+                        </tr>
+                        <tr>
+                            <td>🥉 3º</td>
+                            <td>Beatriz Lima</td>
+                            <td>950</td>
+                        </tr>
+                        <tr>
+                            <td>4º</td>
+                            <td>Eduardo H.</td>
+                            <td>800</td>
+                        </tr>
+                        <tr>
+                            <td>5º</td>
+                            <td>Luana M.</td>
+                            <td>750</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Andrew Bispo. Todos os direitos reservados.</p>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+
+</html>
